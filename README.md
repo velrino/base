@@ -26,6 +26,8 @@ The templates are starting points for a [project brief](templates/PROJECT-BRIEF.
 
 ## Reusable skills
 
+Use the [commit-message skill](skills/commit-message/SKILL.md) to write Git subjects in `EMOJI [CONTEXT] DESC` format. When adopting it in another repository, link the local copy from that repository’s `AGENTS.md`.
+
 Use the [code review skill](skills/review/SKILL.md) to review a file, diff, pull request, or repository. It defines how to trace findings to reachable code, rank them by impact and likelihood, and distinguish verified defects from open questions.
 
 Use the [copywriting specialist skill](skills/copywriting-specialist/SKILL.md) to draft or revise direct-response copy for a specific audience and channel, substantiate claims, and design A/B tests. It defaults to Brazilian Portuguese and adapts to the requested language and market.
